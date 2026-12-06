@@ -34,6 +34,12 @@ Inputs come only from the shared raw store `~/Code/id3x/raw` (`$ID3X_RAW`): the 
 scripts/publish.sh   # build site/, verify it (second build, same hashes), check the exclude list
 ```
 
+Local preview (the `preview` entry of `.claude/launch.json`):
+
+```bash
+python3 -m http.server 3652 --bind 0.0.0.0 --directory site
+```
+
 `site/` (124 files) is **committed**: it is generated on the Mac (the oneliner needs the private
 database), reviewed in the pull request, and on merge the *Website: deploy* workflow checks it,
 scans it with ClamAV, syncs it to bunny.net, purges the CDN and runs the smoke test. `infra/` is
