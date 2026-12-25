@@ -34,7 +34,7 @@ Inputs come only from the shared raw store `~/Code/id3x/raw` (`$ID3X_RAW`): the 
 scripts/publish.sh   # build site/, verify it (second build, same hashes), check the exclude list
 ```
 
-Local preview (the `preview` entry of `.claude/launch.json`):
+Local preview:
 
 ```bash
 python3 -m http.server 3652 --bind 0.0.0.0 --directory site
